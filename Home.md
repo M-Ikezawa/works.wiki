@@ -1,3 +1,1 @@
-# works memo
-
-- [トマトコーポレーション](tomato　corp)
+# w
